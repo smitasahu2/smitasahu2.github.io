@@ -80,7 +80,7 @@ img { width: 100%; height: auto; display: block; }
 .note { padding: 1.4rem 1.5rem; background: var(--tint); border: 1px solid rgba(47,50,127,.12); border-radius: .5rem; }
 .note h2 { font-size: clamp(1.55rem,3vw,2rem); }
 .logo-panel { background: #fff; border: 1px solid var(--line); padding: 1rem; border-radius: .5rem; box-shadow: var(--shadow); }
-.fact-strip { display: grid; grid-template-columns: repeat(4,1fr); background: var(--brand-dark); border-radius: .55rem; overflow: hidden; }
+.fact-strip { display: grid; grid-template-columns: repeat(3,1fr); background: var(--brand-dark); border-radius: .55rem; overflow: hidden; }
 .fact-strip div { padding: 1.1rem 1.15rem; min-width: 0; }
 .fact-strip div + div { border-left: 1px solid rgba(255,255,255,.16); }
 .fact-strip strong,.fact-strip span { display: block; }
