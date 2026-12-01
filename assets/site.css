@@ -136,3 +136,7 @@ figcaption { padding: .65rem .85rem; color: var(--muted); font-size: .9rem; }
   .entry-date span:not(:empty) { display: inline; margin-left: .33rem; }
   .people div { grid-template-columns: 1fr; }
 }
+
+.publication-archive { margin-top: 1.4rem; }
+.publication-archive summary { color: var(--green-dark); cursor: pointer; font-weight: 660; }
+.publication-archive[open] summary { margin-bottom: .85rem; }
